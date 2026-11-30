@@ -1,0 +1,1 @@
+- [Tailwind source scope](tailwind-source-scope.md) — Keep Tailwind v4 scanning inside this app to avoid external Replit artifact paths.
