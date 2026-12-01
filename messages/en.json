@@ -1,0 +1,55 @@
+{
+  "Metadata": {
+    "title": "Portfolio — Sidy Mohamed Senghor",
+    "description": "Portfolio of Sidy Mohamed Senghor."
+  },
+  "Header": {
+    "homeLabel": "Return to the homepage",
+    "navigationLabel": "Main navigation",
+    "mobileNavigationLabel": "Mobile navigation",
+    "navigation": {
+      "about": "About",
+      "skills": "Skills",
+      "projects": "Projects",
+      "experience": "Experience",
+      "contact": "Contact"
+    },
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "languageSelectorLabel": "Choose a language",
+    "switchToFrench": "Switch to French",
+    "switchToEnglish": "Switch to English"
+  },
+  "Footer": {
+    "intro": "I’m available to talk about your projects.",
+    "contactHeading": "Get in touch",
+    "emailAddress": "contact@example.com",
+    "instagram": "Instagram (temporary link)",
+    "linkedin": "LinkedIn (temporary link)",
+    "whatsapp": "WhatsApp (temporary link)"
+  },
+  "ProjectCard": {
+    "imagePlaceholder": "Image coming soon",
+    "technologiesLabel": "Technologies used",
+    "demoLink": "View demo",
+    "codeLink": "View code"
+  },
+  "ComponentsPreview": {
+    "metadataTitle": "Component preview | Portfolio",
+    "metadataDescription": "Temporary page for reviewing the portfolio components.",
+    "eyebrow": "Temporary review page",
+    "heading": "My core components",
+    "intro": "I’m reviewing these components before creating the portfolio pages. This demo content is not a portfolio section.",
+    "containerTitle": "Container",
+    "containerDescription": "I limit the content width to 1200 px and adapt the margins for mobile, tablet and desktop screens.",
+    "buttonsTitle": "Buttons",
+    "primaryButton": "Primary",
+    "secondaryButton": "Secondary",
+    "textLink": "Text link",
+    "disabledButton": "Unavailable",
+    "projectCardTitle": "Project card",
+    "projectTitle": "Temporary project",
+    "projectDescription": "This demo card is a placeholder to be replaced with a personal project and image.",
+    "projectImageAlt": "Temporary placeholder for the project image"
+  }
+}

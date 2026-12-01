@@ -1,0 +1,55 @@
+{
+  "Metadata": {
+    "title": "Portfolio — Sidy Mohamed Senghor",
+    "description": "Portfolio de Sidy Mohamed Senghor."
+  },
+  "Header": {
+    "homeLabel": "Revenir à l’accueil",
+    "navigationLabel": "Navigation principale",
+    "mobileNavigationLabel": "Navigation mobile",
+    "navigation": {
+      "about": "À propos",
+      "skills": "Compétences",
+      "projects": "Projets",
+      "experience": "Expériences",
+      "contact": "Contact"
+    },
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "languageSelectorLabel": "Choisir la langue",
+    "switchToFrench": "Passer en français",
+    "switchToEnglish": "Passer en anglais"
+  },
+  "Footer": {
+    "intro": "Je reste disponible pour échanger autour de vos projets.",
+    "contactHeading": "Me contacter",
+    "emailAddress": "contact@example.com",
+    "instagram": "Instagram (lien temporaire)",
+    "linkedin": "LinkedIn (lien temporaire)",
+    "whatsapp": "WhatsApp (lien temporaire)"
+  },
+  "ProjectCard": {
+    "imagePlaceholder": "Visuel à ajouter",
+    "technologiesLabel": "Technologies utilisées",
+    "demoLink": "Voir la démo",
+    "codeLink": "Voir le code"
+  },
+  "ComponentsPreview": {
+    "metadataTitle": "Aperçu des composants | Portfolio",
+    "metadataDescription": "Page temporaire de validation des composants du portfolio.",
+    "eyebrow": "Page temporaire de validation",
+    "heading": "Mes composants de base",
+    "intro": "Je vérifie ici les composants avant de créer les pages du portfolio. Ce contenu de démonstration ne constitue pas une section du portfolio.",
+    "containerTitle": "Conteneur",
+    "containerDescription": "Je limite la largeur du contenu à 1200 px et adapte les marges aux écrans mobile, tablette et ordinateur.",
+    "buttonsTitle": "Boutons",
+    "primaryButton": "Principal",
+    "secondaryButton": "Secondaire",
+    "textLink": "Lien texte",
+    "disabledButton": "Indisponible",
+    "projectCardTitle": "Carte de projet",
+    "projectTitle": "Projet temporaire",
+    "projectDescription": "Je présente ici une carte de démonstration, à remplacer par un projet et un visuel personnel.",
+    "projectImageAlt": "Emplacement temporaire du visuel personnel du projet"
+  }
+}

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Image as ImageIcon } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { ButtonLink } from "../ui/button";
 
 type ProjectCardProps = {
@@ -21,6 +22,8 @@ export function ProjectCard({
   demoHref,
   codeHref,
 }: ProjectCardProps) {
+  const t = useTranslations("ProjectCard");
+
   return (
     <article className="overflow-hidden rounded-xl bg-background shadow-sm ring-1 ring-primary/10">
       <div className="relative aspect-video overflow-hidden bg-surface">
@@ -39,7 +42,9 @@ export function ProjectCard({
             className="flex h-full flex-col items-center justify-center gap-2 text-primary"
           >
             <ImageIcon aria-hidden="true" size={32} />
-            <span className="text-sm font-medium">Visuel à ajouter</span>
+            <span className="text-sm font-medium">
+              {t("imagePlaceholder")}
+            </span>
           </div>
         )}
       </div>
@@ -48,7 +53,10 @@ export function ProjectCard({
         <h3 className="text-primary">{title}</h3>
         <p className="line-clamp-2 text-text-secondary">{description}</p>
 
-        <ul aria-label="Technologies utilisées" className="flex flex-wrap gap-2">
+        <ul
+          aria-label={t("technologiesLabel")}
+          className="flex flex-wrap gap-2"
+        >
           {technologies.map((technology) => (
             <li
               key={technology}
@@ -66,7 +74,7 @@ export function ProjectCard({
             target="_blank"
             rel="noreferrer"
           >
-            Voir la démo
+            {t("demoLink")}
           </ButtonLink>
           <ButtonLink
             href={codeHref}
@@ -74,7 +82,7 @@ export function ProjectCard({
             target="_blank"
             rel="noreferrer"
           >
-            Voir le code
+            {t("codeLink")}
           </ButtonLink>
         </div>
       </div>
